@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Pay Go - Daily Life Made Simple</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="logo.png" alt="Daily Pay Go Logo" class="logo-img">
+            </a>
+            <div class="nav-links">
+                <a href="#daily">Daily</a>
+                <a href="#pay">Pay</a>
+                <a href="#go">Go</a>
+                <a href="#partner">Partner with us</a>
+            </div>
+            <a href="#download" class="btn btn-primary">Download App</a>
+        </div>
+    </nav>
+
+    <!-- 1. Hero -->
+    <section class="hero">
+        <div class="container reveal">
+            <h1>Your Super App for<br>Daily Life</h1>
+            <p>One unified platform for groceries, payments, and travel. Simplify your life with Daily Pay Go.</p>
+
+            <div class="module-badges">
+                <span class="badge daily"><i class="fas fa-shopping-basket"></i> Daily</span>
+                <span class="badge pay"><i class="fas fa-wallet"></i> Pay</span>
+                <span class="badge go"><i class="fas fa-plane"></i> Go</span>
+            </div>
+
+            <a href="#download" class="btn btn-primary" style="font-size: 1.1rem; padding: 1rem 2rem;">Get Started
+                Now</a>
+            <br>
+            <div class="launch-badge">🚀 Under Beta Testing in Guntur, Live Soon!</div>
+        </div>
+    </section>
+
+    <!-- 2. The Three Modules -->
+    <section class="py-20 bg-light" id="modules">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Everything you need, in one place</h2>
+            </div>
+            <div class="grid-3 reveal">
+                <div class="card daily-card">
+                    <div class="card-icon"><i class="fas fa-shopping-basket"></i></div>
+                    <h3>Daily</h3>
+                    <p>Groceries & essentials from your nearby kirana stores, delivered in minutes.</p>
+                </div>
+                <div class="card pay-card">
+                    <div class="card-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+                    <h3>Pay</h3>
+                    <p>Seamless bill payments, mobile recharges, and money transfers.</p>
+                </div>
+                <div class="card go-card">
+                    <div class="card-icon"><i class="fas fa-car"></i></div>
+                    <h3>Go</h3>
+                    <p>Book rides, flights, and accommodations for your next journey.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. How It Works -->
+    <section class="py-20 how-it-works">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>How It Works</h2>
+                <p>A unified experience across all services</p>
+            </div>
+            <div class="flow-container reveal">
+                <div class="flow-step">
+                    <div class="step-circle">1</div>
+                    <h4>One App</h4>
+                    <p>Download Daily Pay Go</p>
+                </div>
+                <div class="flow-step">
+                    <div class="step-circle">2</div>
+                    <h4>One Account</h4>
+                    <p>Sign up in seconds</p>
+                </div>
+                <div class="flow-step">
+                    <div class="step-circle">3</div>
+                    <h4>Three Services</h4>
+                    <p>Access Daily, Pay & Go</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Daily -->
+    <section class="py-20" id="daily" style="background: rgba(40, 167, 69, 0.05);">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Daily — Groceries & Essentials</h2>
+                <p>Support local stores with real-time ordering and quick delivery.</p>
+            </div>
+
+            <div class="grid-3 mb-8 reveal">
+                <div class="card"><i class="fas fa-store text-success mb-2"
+                        style="font-size: 2rem; color: var(--primary-green)"></i>
+                    <h4>Nearby Kirana</h4>
+                    <p>Shop from your trusted neighborhood stores.</p>
+                </div>
+                <div class="card"><i class="fas fa-bolt text-success mb-2"
+                        style="font-size: 2rem; color: var(--primary-green)"></i>
+                    <h4>Real-time Ordering</h4>
+                    <p>Live status of your grocery order.</p>
+                </div>
+                <div class="card"><i class="fas fa-rupee-sign text-success mb-2"
+                        style="font-size: 2rem; color: var(--primary-green)"></i>
+                    <h4>Flexible Payments</h4>
+                    <p>Cash on Delivery or Online Payment.</p>
+                </div>
+            </div>
+
+            <div class="journey-section reveal">
+                <div class="journey-tabs">
+                    <button class="tab-btn active" onclick="showJourney('customer')">Customer Journey</button>
+                    <button class="tab-btn" onclick="showJourney('store')">Store Agent Journey</button>
+                </div>
+
+                <div id="customer-journey" class="timeline">
+                    <div class="timeline-step">
+                        <div class="step-number">01</div>
+                        <h4>Sign Up / Login</h4>
+                        <p class="text-muted" style="font-size: 0.9rem">Phone, OTP, T&C</p>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="step-number">02</div>
+                        <h4>Set Location</h4>
+                        <p class="text-muted" style="font-size: 0.9rem">Auto or manual</p>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="step-number">03</div>
+                        <h4>Discover Stores</h4>
+                        <p class="text-muted" style="font-size: 0.9rem">Browse nearby</p>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="step-number">04</div>
+                        <h4>Add to Cart</h4>
+                        <p class="text-muted" style="font-size: 0.9rem">Select items</p>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="step-number">05</div>
+                        <h4>Checkout</h4>
+                        <p class="text-muted" style="font-size: 0.9rem">Confirm & pay</p>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="step-number">06</div>
+                        <h4>Order Placed</h4>
+                        <p class="text-muted" style="font-size: 0.9rem">60s acceptance</p>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="step-number">07</div>
+                        <h4>Track</h4>
+                        <p class="text-muted" style="font-size: 0.9rem">Real-time status</p>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="step-number">08</div>
+                        <h4>Delivered</h4>
+                        <p class="text-muted" style="font-size: 0.9rem">Rate & review</p>
+                    </div>
+                </div>
+
+                <div id="store-journey" class="timeline" style="display: none;">
+                    <div class="timeline-step">
+                        <div class="step-number">01</div>
+                        <h4>Login</h4>
+                        <p class="text-muted" style="font-size: 0.9rem">Admin credentials</p>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="step-number">02</div>
+                        <h4>Setup Catalog</h4>
+                        <p class="text-muted" style="font-size: 0.9rem">Add/import products</p>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="step-number">03</div>
+                        <h4>Receive Order</h4>
+                        <p class="text-muted" style="font-size: 0.9rem">New notification</p>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="step-number">04</div>
+                        <h4>Accept/Reject</h4>
+                        <p class="text-muted" style="font-size: 0.9rem">Within 60s</p>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="step-number">05</div>
+                        <h4>Prepare</h4>
+                        <p class="text-muted" style="font-size: 0.9rem">Pack & update</p>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="step-number">06</div>
+                        <h4>Self-Deliver</h4>
+                        <p class="text-muted" style="font-size: 0.9rem">Store delivers</p>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="step-number">07</div>
+                        <h4>Mark Done</h4>
+                        <p class="text-muted" style="font-size: 0.9rem">Confirm in app</p>
+                    </div>
+                    <div class="timeline-step">
+                        <div class="step-number">08</div>
+                        <h4>Analytics</h4>
+                        <p class="text-muted" style="font-size: 0.9rem">Check sales</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Pay -->
+    <section class="py-20" id="pay" style="background: rgba(253, 126, 20, 0.05); overflow: hidden;">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Your Complete Payment Hub</h2>
+                <p>From insurance to education, FASTag to utilities—handle every payment effortlessly with bank-grade security.</p>
+            </div>
+
+            <div class="grid-3 reveal mb-8">
+                <!-- Education Fee -->
+                <div class="card" style="border-top: 5px solid var(--primary-blue);">
+                    <div class="card-icon" style="background: rgba(0, 86, 179, 0.1); color: var(--primary-blue);"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>Education Fees</h3>
+                    <p>Pay school & college fees online with flexible EMI options.</p>
+                    <div style="display: flex; gap: 0.5rem; justify-content: center; margin-top: 1rem;">
+                        <span class="badge" style="font-size: 0.75rem; padding: 0.25rem 0.75rem;"><i class="fas fa-school"></i> 10K+ Schools</span>
+                        <span class="badge" style="font-size: 0.75rem; padding: 0.25rem 0.75rem;"><i class="fas fa-bolt"></i> Instant</span>
+                    </div>
+                </div>
+                <!-- FASTag -->
+                <div class="card" style="border-top: 5px solid var(--primary-green);">
+                    <div class="card-icon" style="background: rgba(40, 167, 69, 0.1); color: var(--primary-green);"><i class="fas fa-car-side"></i></div>
+                    <h3>FASTag Recharge</h3>
+                    <p>All banks supported with instant 0.5s activation.</p>
+                    <div style="display: flex; gap: 0.5rem; justify-content: center; margin-top: 1rem;">
+                        <span class="badge" style="font-size: 0.75rem; padding: 0.25rem 0.75rem;"><i class="fas fa-university"></i> All Banks</span>
+                    </div>
+                </div>
+                <!-- Insurance -->
+                <div class="card" style="border-top: 5px solid var(--primary-orange);">
+                    <div class="card-icon" style="background: rgba(253, 126, 20, 0.1); color: var(--primary-orange);"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Insurance Premium</h3>
+                    <p>Life, health & vehicle coverage. 50+ companies nationwide.</p>
+                    <div style="display: flex; gap: 0.5rem; justify-content: center; margin-top: 1rem;">
+                        <span class="badge" style="font-size: 0.75rem; padding: 0.25rem 0.75rem;"><i class="fas fa-file-invoice"></i> Real-time Receipt</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-title reveal mt-8">
+                <h3>Powered by BBPS Ecosystem</h3>
+                <p>100+ services live on a single platform.</p>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem;" class="reveal">
+                <div class="card" style="padding: 1.5rem;">
+                    <i class="fas fa-lightbulb mb-2" style="font-size: 2rem; color: var(--primary-orange)"></i>
+                    <h4 style="margin-bottom: 0;">Electricity</h4>
+                </div>
+                <div class="card" style="padding: 1.5rem;">
+                    <i class="fas fa-wifi mb-2" style="font-size: 2rem; color: var(--primary-blue)"></i>
+                    <h4 style="margin-bottom: 0;">Broadband</h4>
+                </div>
+                <div class="card" style="padding: 1.5rem;">
+                    <i class="fas fa-building mb-2" style="font-size: 2rem; color: var(--primary-green)"></i>
+                    <h4 style="margin-bottom: 0;">Municipal Tax</h4>
+                </div>
+                <div class="card" style="padding: 1.5rem;">
+                    <i class="fas fa-ticket-alt mb-2" style="font-size: 2rem; color: #e83e8c"></i>
+                    <h4 style="margin-bottom: 0;">E-Challan</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Go -->
+    <section class="py-20" id="go" style="background: rgba(0, 86, 179, 0.05);">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Go — Transport & Stay</h2>
+                <p>Your travel companion for every journey.</p>
+            </div>
+
+            <div class="grid-3 reveal">
+                <div class="card">
+                    <div
+                        style="height: 150px; background: url('https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=500&q=80') center/cover; border-radius: 8px; margin-bottom: 1rem;">
+                    </div>
+                    <h3>Book Rides</h3>
+                    <p>Find the best cabs and autos for your daily commute.</p>
+                </div>
+                <div class="card">
+                    <div
+                        style="height: 150px; background: url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&q=80') center/cover; border-radius: 8px; margin-bottom: 1rem;">
+                    </div>
+                    <h3>Hotels & Stay</h3>
+                    <p>Discover and book comfortable accommodations.</p>
+                </div>
+                <div class="card">
+                    <div
+                        style="height: 150px; background: url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=500&q=80') center/cover; border-radius: 8px; margin-bottom: 1rem;">
+                    </div>
+                    <h3>Manage Trips</h3>
+                    <p>Keep track of all your upcoming itineraries in one place.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Why Daily Pay Go -->
+    <section class="py-20 dark-section">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Why Choose Daily Pay Go?</h2>
+            </div>
+            <div class="grid-3 reveal">
+                <div class="dark-card text-center">
+                    <i class="fas fa-layer-group mb-4" style="font-size: 2.5rem; color: white;"></i>
+                    <h3>One App for Life</h3>
+                    <p>Stop juggling multiple apps. We bring your daily needs into a single, elegant experience.</p>
+                </div>
+                <div class="dark-card text-center">
+                    <i class="fas fa-map-marker-alt mb-4" style="font-size: 2.5rem; color: var(--primary-green);"></i>
+                    <h3>Local-First</h3>
+                    <p>We empower real neighborhood stores, not giant dark warehouses.</p>
+                </div>
+                <div class="dark-card text-center">
+                    <i class="fas fa-heart mb-4" style="font-size: 2.5rem; color: var(--primary-orange);"></i>
+                    <h3>Trusted & Familiar</h3>
+                    <p>Built for India, understanding the local nuances of shopping, paying, and traveling.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Partner -->
+    <section class="py-20" id="partner">
+        <div class="container">
+            <div class="grid-3 reveal" style="grid-template-columns: 1fr 1fr; align-items: center;">
+                <div>
+                    <h2>Grow Your Business with Us</h2>
+                    <p class="mb-4">Get your kirana store or service listed on Daily Pay Go and reach thousands of local
+                        customers.</p>
+                    <ul style="list-style: none; padding: 0; margin-bottom: 2rem;">
+                        <li class="mb-2"><i class="fas fa-check text-success"
+                                style="color: var(--primary-green); margin-right: 10px;"></i> Digital storefront in
+                            minutes</li>
+                        <li class="mb-2"><i class="fas fa-check text-success"
+                                style="color: var(--primary-green); margin-right: 10px;"></i> Easy order management</li>
+                        <li class="mb-2"><i class="fas fa-check text-success"
+                                style="color: var(--primary-green); margin-right: 10px;"></i> Analytics and insights
+                        </li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3 class="mb-4">Join the Waitlist</h3>
+                    <form id="partnerForm"
+                        onsubmit="event.preventDefault(); alert('Thanks for your interest! We will contact you soon.');">
+                        <div class="form-group">
+                            <label>Store Name</label>
+                            <input type="text" class="form-control" required placeholder="Sri Balaji Kirana">
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" class="form-control" required placeholder="+91 xxxxx xxxxx">
+                        </div>
+                        <div class="form-group">
+                            <label>City</label>
+                            <input type="text" class="form-control" required placeholder="Hyderabad">
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Interest</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. City Coverage -->
+    <section class="py-20 bg-light">
+        <div class="container text-center reveal">
+            <h2>City Coverage</h2>
+            <p class="mb-8">Expanding rapidly across India</p>
+
+            <div
+                style="display: inline-block; padding: 1.5rem 3rem; background: rgba(40, 167, 69, 0.1); border-radius: 12px; border: 2px solid var(--primary-green); margin-bottom: 3rem;">
+                <h3 style="color: var(--primary-green); margin: 0;"><i class="fas fa-map-pin"></i> Under Beta Testing in
+                    Guntur</h3>
+            </div>
+
+            <h4 class="mb-4 text-muted">Upcoming Cities</h4>
+            <div style="display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap;">
+                <span class="badge" style="font-size: 1.1rem; padding: 0.8rem 1.5rem;">Bengaluru</span>
+                <span class="badge" style="font-size: 1.1rem; padding: 0.8rem 1.5rem;">Chennai</span>
+                <span class="badge" style="font-size: 1.1rem; padding: 0.8rem 1.5rem;">Pune</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Testimonials (Placeholder) -->
+    <section class="py-20 text-center reveal">
+        <div class="container">
+            <h2>Loved by Users & Partners</h2>
+            <p class="text-muted mb-4">Stories from our community</p>
+            <div style="padding: 3rem; background: rgba(0,0,0,0.02); border-radius: 12px; border: 1px dashed #cbd5e1;">
+                <h3 class="text-muted">Coming Soon post-launch</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. FAQ -->
+    <section class="py-20 bg-light">
+        <div class="container max-w-3xl" style="max-width: 800px;">
+            <div class="section-title reveal">
+                <h2>Frequently Asked Questions</h2>
+            </div>
+
+            <div class="faq-item reveal">
+                <div class="faq-question">
+                    What is Daily Pay Go?
+                    <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Daily Pay Go is a super app that combines three essential services into one platform: Daily
+                        (groceries from local stores), Pay (utility bills and transfers), and Go (transport and
+                        accommodation bookings).</p>
+                </div>
+            </div>
+
+            <div class="faq-item reveal">
+                <div class="faq-question">
+                    How fast is the grocery delivery?
+                    <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Delivery times depend on the specific kirana store, but since we connect you with nearby
+                        neighborhood stores, deliveries are typically much faster than traditional warehouse-based
+                        models.</p>
+                </div>
+            </div>
+
+            <div class="faq-item reveal">
+                <div class="faq-question">
+                    Are the bill payments instant?
+                    <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Yes, all utility bill payments and recharges made through the Pay module are processed instantly.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item reveal">
+                <div class="faq-question">
+                    How can I list my store?
+                    <i class="fas fa-chevron-down faq-icon"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Simply fill out the "Join the Waitlist" form in the Partner section of this page, and our team
+                        will get in touch with you to set up your digital storefront.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="logo.png" alt="Daily Pay Go"
+                        style="height: 40px; margin-bottom: 1.5rem; filter: brightness(0) invert(1);">
+                    <p>Daily Life Made Simple. Your trusted companion for groceries, payments, and travel.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Modules</h4>
+                    <ul class="footer-links">
+                        <li><a href="#daily">Daily - Groceries</a></li>
+                        <li><a href="#pay">Pay - Payments</a></li>
+                        <li><a href="#go">Go - Travel</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#partner">Partner Program</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Daily Pay Go. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
